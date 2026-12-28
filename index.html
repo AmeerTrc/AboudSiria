@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aboud Siria · عبود شاورما — Shawarma sírio no Largo do Paissandú</title>
+<meta name="description" content="Shawarma sírio no centro de São Paulo. Largo do Paissandú, 55. Segunda a sábado, das 9h às 20h.">
+<meta name="theme-color" content="#b4301f">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Aboud Siria","servesCuisine":"Síria","telephone":"+55-11-95842-1962",
+"address":{"@type":"PostalAddress","streetAddress":"Largo do Paissandú, 55","addressLocality":"São Paulo","addressRegion":"SP","postalCode":"01034-010","addressCountry":"BR"},
+"geo":{"@type":"GeoCoordinates","latitude":-23.5427166,"longitude":-46.6385356},
+"openingHours":"Mo-Sa 09:00-20:00"}
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio"><img src="assets/logo.svg" alt="" width="44" height="44"><span>Aboud <b>Siria</b></span></a>
+  <nav>
+    <a href="#cardapio" data-i18n="navMenu">Cardápio</a>
+    <a href="#monte" data-i18n="navBuild">Monte o seu</a>
+    <a href="#local" data-i18n="navVisit">Onde estamos</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="pt" aria-pressed="true">PT</button>
+    <button data-lang="ar" aria-pressed="false">ع</button>
+    <button data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="hero-text">
+    <p class="status" id="status" hidden></p>
+    <h1><span data-i18n="h1a">Damasco</span><span class="alt" data-i18n="h1b">no coração</span><span data-i18n="h1c">de São Paulo</span></h1>
+    <p class="ar-name" lang="ar" dir="rtl">عبّود شاورما سوريا</p>
+    <p class="lead" data-i18n="lead">Shawarma sírio de frango, carne ou misto, fatiado na hora, no Largo do Paissandú.</p>
+    <div class="cta">
+      <a class="btn red" href="#monte" data-i18n="ctaOrder">Monte seu pedido</a>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=-23.5427166,-46.6385356" target="_blank" rel="noopener" data-i18n="ctaRoute">Como chegar</a>
+    </div>
+  </div>
+  <div class="hero-art"><img src="assets/spit.svg" width="520" height="760" alt="Ilustração do espeto de shawarma"></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>شاورما دجاج ✦ SHAWARMA ✦ شاورما لحم ✦ FALAFEL ✦ كبة ✦ ESFIHA ✦ حلويات ✦ DOCES ÁRABES ✦&nbsp;</span>
+  <span>شاورما دجاج ✦ SHAWARMA ✦ شاورما لحم ✦ FALAFEL ✦ كبة ✦ ESFIHA ✦ حلويات ✦ DOCES ÁRABES ✦&nbsp;</span>
+</div></div>
+
+<section id="cardapio" class="menu">
+  <h2 data-i18n="menuTitle">Da nossa cozinha</h2>
+  <p class="sub" data-i18n="menuSub">Preços e disponibilidade: consulte no balcão.</p>
+  <ul class="cards">
+    <li><img src="assets/chicken.svg" alt="" loading="lazy"><h3 data-i18n="chicken">Shawarma de frango</h3><p data-i18n="chickenD">Frango temperado, assado no espeto e enrolado no pão árabe.</p></li>
+    <li><img src="assets/beef.svg" alt="" loading="lazy"><h3 data-i18n="beef">Shawarma de carne</h3><p data-i18n="beefD">Fatias de carne com as bordas tostadas.</p></li>
+    <li><img src="assets/mixed.svg" alt="" loading="lazy"><h3 data-i18n="mixed">Shawarma misto</h3><p data-i18n="mixedD">Frango e carne juntos, para quem não quer escolher.</p></li>
+    <li><img src="assets/falafel.svg" alt="" loading="lazy"><h3 data-i18n="falafel">Falafel</h3><p data-i18n="falafelD">Bolinhos vegetais, crocantes por fora e verdes por dentro.</p></li>
+    <li><img src="assets/kibbeh.svg" alt="" loading="lazy"><h3 data-i18n="kibbeh">Kibe</h3><p data-i18n="kibbehD">O clássico árabe, sequinho e crocante.</p></li>
+    <li><img src="assets/esfiha.svg" alt="" loading="lazy"><h3 data-i18n="esfiha">Esfiha</h3><p data-i18n="esfihaD">Massa macia com recheio bem temperado.</p></li>
+    <li><img src="assets/sweets.svg" alt="" loading="lazy"><h3 data-i18n="sweets">Doces árabes</h3><p data-i18n="sweetsD">Mel, nozes e pistache para fechar a refeição.</p></li>
+  </ul>
+</section>
+
+<section id="monte" class="build">
+  <div>
+    <h2 data-i18n="buildTitle">Monte o seu</h2>
+    <p class="sub" data-i18n="buildSub">Escolha, confira e envie pelo WhatsApp.</p>
+    <form id="order">
+      <fieldset><legend data-i18n="protein">Recheio</legend>
+        <label><input type="radio" name="p" value="chicken" checked><span data-i18n="pChicken">Frango</span></label>
+        <label><input type="radio" name="p" value="beef"><span data-i18n="pBeef">Carne</span></label>
+        <label><input type="radio" name="p" value="mixed"><span data-i18n="pMixed">Misto</span></label>
+        <label><input type="radio" name="p" value="falafel"><span data-i18n="falafel">Falafel</span></label>
+      </fieldset>
+      <fieldset><legend data-i18n="extras">Acompanhamentos</legend>
+        <label><input type="checkbox" name="x" value="garlic" checked><span data-i18n="garlic">Pasta de alho</span></label>
+        <label><input type="checkbox" name="x" value="tahini"><span data-i18n="tahini">Tahine</span></label>
+        <label><input type="checkbox" name="x" value="fries" checked><span data-i18n="fries">Batata frita</span></label>
+        <label><input type="checkbox" name="x" value="pepper"><span data-i18n="pepper">Molho de pimenta</span></label>
+      </fieldset>
+      <div class="qty"><span data-i18n="qty">Quantidade</span>
+        <button type="button" id="minus" aria-label="-">−</button><output id="q">1</output><button type="button" id="plus" aria-label="+">+</button>
+      </div>
+    </form>
+  </div>
+  <aside class="ticket" aria-live="polite">
+    <img id="preview" src="assets/chicken.svg" alt="">
+    <p id="summary"></p>
+    <a class="btn red" id="send" target="_blank" rel="noopener" data-i18n="send">Enviar pelo WhatsApp</a>
+  </aside>
+</section>
+
+<section class="story">
+  <h2 data-i18n="storyTitle">Da Síria ao Paissandú</h2>
+  <p data-i18n="story">Aboud trouxe da Síria o jeito de fazer shawarma e, em 2017, abriu um pequeno ponto no Largo do Paissandú. A fila cresceu, o salão também, e o cardápio ganhou kibes, esfihas e doces árabes.</p>
+  <p class="big" lang="ar" dir="rtl">أهلاً وسهلاً</p>
+</section>
+
+<section id="local" class="visit">
+  <div class="card">
+    <h2 data-i18n="visitTitle">Onde estamos</h2>
+    <address dir="ltr">Largo do Paissandú, 55<br>Centro Histórico · São Paulo – SP<br>CEP 01034-010</address>
+    <p><a class="phone" href="tel:+5511958421962" dir="ltr">+55 11 95842-1962</a></p>
+    <table>
+      <tr><th data-i18n="weekdays">Segunda a sábado</th><td dir="ltr">09:00 – 20:00</td></tr>
+      <tr><th data-i18n="sunday">Domingo</th><td data-i18n="closed">Fechado</td></tr>
+    </table>
+    <div class="cta">
+      <button class="btn" id="copy" type="button" data-i18n="copy">Copiar endereço</button>
+      <a class="btn red" href="https://maps.app.goo.gl/6xFadoHhvUD3RSAE8" target="_blank" rel="noopener" data-i18n="openMaps">Abrir no Google Maps</a>
+    </div>
+  </div>
+  <iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Aboud%20Siria%2C%20Largo%20do%20Paissand%C3%BA%2055%2C%20S%C3%A3o%20Paulo&z=17&output=embed"></iframe>
+</section>
+</main>
+
+<footer><img src="assets/logo.svg" alt="" width="56" height="56"><p>Aboud Siria · Largo do Paissandú, 55 · São Paulo</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
