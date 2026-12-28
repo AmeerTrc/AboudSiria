@@ -18,17 +18,23 @@
 </head>
 <body>
 <header class="top">
+  <div class="bar">
+    <a class="logo" href="#inicio" dir="ltr">ABOUD <small>SIRIA</small></a>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="pt" aria-pressed="true">PT</button>
+      <button data-lang="ar" aria-pressed="false">ع</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
   <nav>
+    <a href="#inicio" data-i18n="navHome" aria-current="true">Início</a>
+    <a href="#historia" data-i18n="navStory">Nossa história</a>
     <a href="#cardapio" data-i18n="navMenu">Cardápio</a>
     <a href="#monte" data-i18n="navBuild">Pedido</a>
     <a href="#local" data-i18n="navVisit">Local</a>
   </nav>
-  <div class="langs" role="group" aria-label="Language">
-    <button data-lang="pt" aria-pressed="true">PT</button>
-    <button data-lang="ar" aria-pressed="false">ع</button>
-    <button data-lang="en" aria-pressed="false">EN</button>
-  </div>
 </header>
+
 
 <main id="inicio">
 <section class="hero">
@@ -42,10 +48,19 @@
   </div>
 </section>
 
-<section id="cardapio">
   <ul class="thumbs" aria-hidden="true">
     <li><img src="img/wraps.jpg" alt=""></li><li><img src="img/plate.jpg" alt=""></li><li><img src="img/flame.jpg" alt=""></li>
   </ul>
+
+<section class="story" id="historia">
+  <p class="since" data-i18n="since">Desde 2017</p>
+  <h2 data-i18n="storyTitle">Da Síria ao Paissandú</h2>
+  <p data-i18n="story">Em 2017, Aboud acendeu o fogo num cantinho do Largo do Paissandú, trazendo da Síria uma receita e muita vontade de recomeçar.</p>
+  <p data-i18n="story2">O aroma atravessou a praça, a fila cresceu e o cantinho virou ponto de encontro no coração de São Paulo. Desde então, cada shawarma é servido como se recebe um amigo em casa: quente, generoso e feito na hora.</p>
+  <p class="welcome" lang="ar" dir="rtl">أهلاً وسهلاً</p>
+</section>
+
+<section id="cardapio">
   <h2 data-i18n="menuTitle">Da nossa cozinha</h2>
   <ul class="list">
     <li><h3 data-i18n="chicken">Shawarma de frango</h3><p data-i18n="chickenD">Frango temperado, assado no espeto e enrolado no pão árabe.</p></li>
@@ -85,11 +100,6 @@
     <p id="summary"></p>
     <a class="btn gold" id="send" target="_blank" rel="noopener" data-i18n="send">Enviar pelo WhatsApp</a>
   </aside>
-</section>
-
-<section class="story">
-  <h2 data-i18n="storyTitle">Da Síria ao Paissandú</h2>
-  <p data-i18n="story">Aboud trouxe da Síria o jeito de fazer shawarma e, em 2017, abriu um pequeno ponto no Largo do Paissandú. A fila cresceu, o salão também, e o cardápio ganhou kibes, esfihas e doces árabes.</p>
 </section>
 
 <section id="local" class="visit">

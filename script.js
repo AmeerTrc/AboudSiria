@@ -17,10 +17,12 @@ const AR = {
   protein:'الحشوة', pChicken:'دجاج', pBeef:'لحم', pMixed:'مشكّل',
   extras:'الإضافات', garlic:'ثومية', tahini:'طحينة', fries:'بطاطا مقلية', pepper:'صلصة حارة',
   qty:'العدد', send:'أرسل عبر واتساب',
-  storyTitle:'من سوريا إلى Paissandú',
-  story:'جاء عبّود من سوريا ومعه طريقة الشاورما الأصيلة، وفي 2017 فتح محلاً صغيراً في ساحة Paissandú. كبر الطابور وكبر المحل، وانضمت للمنيو الكبة والصفيحة والحلويات العربية.',
   visitTitle:'وين مكاننا', weekdays:'الإثنين إلى السبت', sunday:'الأحد', closed:'مغلق',
-  copy:'انسخ العنوان', openMaps:'افتح في خرائط Google'
+  copy:'انسخ العنوان', openMaps:'افتح في خرائط Google',
+  navHome:'الرئيسية', navStory:'حكايتنا', since:'منذ 2017',
+  storyTitle:'من سوريا إلى Paissandú',
+  story:'في 2017 أشعل عبّود ناره في ركن صغير بساحة Paissandú، حاملاً من سوريا وصفةً وإصراراً على بداية جديدة.',
+  story2:'عبرت الرائحة الساحة، وكبر الطابور، وصار الركن الصغير ملتقى في قلب ساو باولو. ومن يومها نقدّم كل شاورما كما نستقبل صديقاً في بيتنا: ساخنة وسخية ومحضّرة أمامك.'
 };
 
 const EN = {
@@ -40,10 +42,12 @@ const EN = {
   protein:'Filling', pChicken:'Chicken', pBeef:'Beef', pMixed:'Mixed',
   extras:'Extras', garlic:'Garlic sauce', tahini:'Tahini', fries:'French fries', pepper:'Hot sauce',
   qty:'Quantity', send:'Send on WhatsApp',
-  storyTitle:'From Syria to Paissandú',
-  story:'Aboud brought his way of making shawarma from Syria and in 2017 opened a tiny spot at Largo do Paissandú. The line grew, so did the room, and the menu gained kibbeh, sfiha and Arabic sweets.',
   visitTitle:'Find us', weekdays:'Monday to Saturday', sunday:'Sunday', closed:'Closed',
-  copy:'Copy address', openMaps:'Open in Google Maps'
+  copy:'Copy address', openMaps:'Open in Google Maps',
+  navHome:'Home', navStory:'Our story', since:'Since 2017',
+  storyTitle:'From Syria to Paissandú',
+  story:'In 2017 Aboud lit his fire in a tiny corner of Largo do Paissandú, bringing from Syria a recipe and the will to start again.',
+  story2:'The aroma crossed the square, the line grew, and the little corner became a meeting point in the heart of São Paulo. Ever since, each shawarma is served the way you welcome a friend home: hot, generous and made in front of you.'
 };
 
 const $ = s => document.querySelector(s);
@@ -109,3 +113,23 @@ let saved;
 try { saved = localStorage.getItem('lang'); } catch {}
 setLang(saved || 'pt');
 setInterval(status, 60000);
+
+// highlight the section being read
+const links = [...document.querySelectorAll('nav a')];
+const spy = () => {
+  let id = 'inicio';
+  for (const l of links.slice(1)) {
+    const sec = document.querySelector(l.hash);
+    if (sec.getBoundingClientRect().top < innerHeight * .4) id = sec.id;
+  }
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) id = 'local';
+  for (const l of links) {
+    const on = l.hash === '#' + id;
+    if (on && !l.hasAttribute('aria-current')) {
+      const nav = l.parentElement, a = l.getBoundingClientRect(), n = nav.getBoundingClientRect();
+      nav.scrollBy({ left: a.left + a.width / 2 - n.left - n.width / 2 });
+    }
+    on ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current');
+  }
+};
+addEventListener('scroll', spy, { passive: true });
