@@ -91,3 +91,4 @@ footer::before{top:0}
   .build{padding-inline:1rem}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+main{overflow-x:clip}
