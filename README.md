@@ -13,3 +13,7 @@ Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
 - Autorização para publicar o site em nome do restaurante
 
 Ilustrações em `assets/` feitas especialmente para este site.
+
+## Railway
+New Project → Deploy from GitHub repo → depois Settings → Networking → Generate Domain.
+O `Dockerfile` serve o site com Caddy na porta `$PORT`.
