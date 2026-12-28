@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Aboud Siria · عبود شاورما — Shawarma sírio no Largo do Paissandú</title>
 <meta name="description" content="Shawarma sírio no centro de São Paulo. Largo do Paissandú, 55. Segunda a sábado, das 9h às 20h.">
-<meta name="theme-color" content="#b4301f">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#100c09">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
@@ -18,11 +18,10 @@
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#inicio"><img src="assets/logo.svg" alt="" width="44" height="44"><span>Aboud <b>Siria</b></span></a>
   <nav>
     <a href="#cardapio" data-i18n="navMenu">Cardápio</a>
-    <a href="#monte" data-i18n="navBuild">Monte o seu</a>
-    <a href="#local" data-i18n="navVisit">Onde estamos</a>
+    <a href="#monte" data-i18n="navBuild">Pedido</a>
+    <a href="#local" data-i18n="navVisit">Local</a>
   </nav>
   <div class="langs" role="group" aria-label="Language">
     <button data-lang="pt" aria-pressed="true">PT</button>
@@ -33,36 +32,31 @@
 
 <main id="inicio">
 <section class="hero">
+  <div class="brand" lang="en" dir="ltr">ABOUD<small>SIRIA</small></div>
+  <img class="spit" src="img/spit.jpg" width="378" height="725" alt="Espeto de shawarma na brasa">
   <div class="hero-text">
+    <h1 data-i18n="h1">Shawarma no fogo</h1>
+    <p class="lead" data-i18n="lead">Sabor sírio de frango, carne ou misto, no Largo do Paissandú.</p>
     <p class="status" id="status" hidden></p>
-    <h1><span data-i18n="h1a">Damasco</span><span class="alt" data-i18n="h1b">no coração</span><span data-i18n="h1c">de São Paulo</span></h1>
-    <p class="ar-name" lang="ar" dir="rtl">عبّود شاورما سوريا</p>
-    <p class="lead" data-i18n="lead">Shawarma sírio de frango, carne ou misto, fatiado na hora, no Largo do Paissandú.</p>
-    <div class="cta">
-      <a class="btn red" href="#monte" data-i18n="ctaOrder">Monte seu pedido</a>
-      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=-23.5427166,-46.6385356" target="_blank" rel="noopener" data-i18n="ctaRoute">Como chegar</a>
-    </div>
+    <a class="btn ghost" href="#monte" data-i18n="ctaOrder">Pedir agora</a>
   </div>
-  <div class="hero-art"><img src="assets/spit.svg" width="520" height="760" alt="Ilustração do espeto de shawarma"></div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div>
-  <span>شاورما دجاج ✦ SHAWARMA ✦ شاورما لحم ✦ FALAFEL ✦ كبة ✦ ESFIHA ✦ حلويات ✦ DOCES ÁRABES ✦&nbsp;</span>
-  <span>شاورما دجاج ✦ SHAWARMA ✦ شاورما لحم ✦ FALAFEL ✦ كبة ✦ ESFIHA ✦ حلويات ✦ DOCES ÁRABES ✦&nbsp;</span>
-</div></div>
-
-<section id="cardapio" class="menu">
-  <h2 data-i18n="menuTitle">Da nossa cozinha</h2>
-  <p class="sub" data-i18n="menuSub">Preços e disponibilidade: consulte no balcão.</p>
-  <ul class="cards">
-    <li><img src="assets/chicken.svg" alt="" loading="lazy"><h3 data-i18n="chicken">Shawarma de frango</h3><p data-i18n="chickenD">Frango temperado, assado no espeto e enrolado no pão árabe.</p></li>
-    <li><img src="assets/beef.svg" alt="" loading="lazy"><h3 data-i18n="beef">Shawarma de carne</h3><p data-i18n="beefD">Fatias de carne com as bordas tostadas.</p></li>
-    <li><img src="assets/mixed.svg" alt="" loading="lazy"><h3 data-i18n="mixed">Shawarma misto</h3><p data-i18n="mixedD">Frango e carne juntos, para quem não quer escolher.</p></li>
-    <li><img src="assets/falafel.svg" alt="" loading="lazy"><h3 data-i18n="falafel">Falafel</h3><p data-i18n="falafelD">Bolinhos vegetais, crocantes por fora e verdes por dentro.</p></li>
-    <li><img src="assets/kibbeh.svg" alt="" loading="lazy"><h3 data-i18n="kibbeh">Kibe</h3><p data-i18n="kibbehD">O clássico árabe, sequinho e crocante.</p></li>
-    <li><img src="assets/esfiha.svg" alt="" loading="lazy"><h3 data-i18n="esfiha">Esfiha</h3><p data-i18n="esfihaD">Massa macia com recheio bem temperado.</p></li>
-    <li><img src="assets/sweets.svg" alt="" loading="lazy"><h3 data-i18n="sweets">Doces árabes</h3><p data-i18n="sweetsD">Mel, nozes e pistache para fechar a refeição.</p></li>
+<section id="cardapio">
+  <ul class="thumbs" aria-hidden="true">
+    <li><img src="img/wraps.jpg" alt=""></li><li><img src="img/plate.jpg" alt=""></li><li><img src="img/flame.jpg" alt=""></li>
   </ul>
+  <h2 data-i18n="menuTitle">Da nossa cozinha</h2>
+  <ul class="list">
+    <li><h3 data-i18n="chicken">Shawarma de frango</h3><p data-i18n="chickenD">Frango temperado, assado no espeto e enrolado no pão árabe.</p></li>
+    <li><h3 data-i18n="beef">Shawarma de carne</h3><p data-i18n="beefD">Fatias de carne com as bordas tostadas.</p></li>
+    <li><h3 data-i18n="mixed">Shawarma misto</h3><p data-i18n="mixedD">Frango e carne juntos, para quem não quer escolher.</p></li>
+    <li><h3 data-i18n="falafel">Falafel</h3><p data-i18n="falafelD">Bolinhos vegetais, crocantes por fora e verdes por dentro.</p></li>
+    <li><h3 data-i18n="kibbeh">Kibe</h3><p data-i18n="kibbehD">O clássico árabe, sequinho e crocante.</p></li>
+    <li><h3 data-i18n="esfiha">Esfiha</h3><p data-i18n="esfihaD">Massa macia com recheio bem temperado.</p></li>
+    <li><h3 data-i18n="sweets">Doces árabes</h3><p data-i18n="sweetsD">Mel, nozes e pistache para fechar a refeição.</p></li>
+  </ul>
+  <p class="sub" data-i18n="menuSub">Preços e disponibilidade: consulte no balcão.</p>
 </section>
 
 <section id="monte" class="build">
@@ -88,16 +82,14 @@
     </form>
   </div>
   <aside class="ticket" aria-live="polite">
-    <img id="preview" src="assets/chicken.svg" alt="">
     <p id="summary"></p>
-    <a class="btn red" id="send" target="_blank" rel="noopener" data-i18n="send">Enviar pelo WhatsApp</a>
+    <a class="btn gold" id="send" target="_blank" rel="noopener" data-i18n="send">Enviar pelo WhatsApp</a>
   </aside>
 </section>
 
 <section class="story">
   <h2 data-i18n="storyTitle">Da Síria ao Paissandú</h2>
   <p data-i18n="story">Aboud trouxe da Síria o jeito de fazer shawarma e, em 2017, abriu um pequeno ponto no Largo do Paissandú. A fila cresceu, o salão também, e o cardápio ganhou kibes, esfihas e doces árabes.</p>
-  <p class="big" lang="ar" dir="rtl">أهلاً وسهلاً</p>
 </section>
 
 <section id="local" class="visit">
@@ -111,14 +103,15 @@
     </table>
     <div class="cta">
       <button class="btn" id="copy" type="button" data-i18n="copy">Copiar endereço</button>
-      <a class="btn red" href="https://maps.app.goo.gl/6xFadoHhvUD3RSAE8" target="_blank" rel="noopener" data-i18n="openMaps">Abrir no Google Maps</a>
+      <a class="btn gold" href="https://maps.app.goo.gl/6xFadoHhvUD3RSAE8" target="_blank" rel="noopener" data-i18n="openMaps">Abrir no Google Maps</a>
     </div>
   </div>
   <iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Aboud%20Siria%2C%20Largo%20do%20Paissand%C3%BA%2055%2C%20S%C3%A3o%20Paulo&z=17&output=embed"></iframe>
 </section>
 </main>
 
-<footer><img src="assets/logo.svg" alt="" width="56" height="56"><p>Aboud Siria · Largo do Paissandú, 55 · São Paulo</p></footer>
+<a class="btn gold order" href="#monte" data-i18n="ctaOrder">Pedir agora</a>
+<footer><p dir="ltr">Largo do Paissandú, 55 · São Paulo</p></footer>
 <script src="script.js"></script>
 </body>
 </html>

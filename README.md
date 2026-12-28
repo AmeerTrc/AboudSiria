@@ -12,7 +12,7 @@ Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
 - O texto da história
 - Autorização para publicar o site em nome do restaurante
 
-Ilustrações em `assets/` feitas especialmente para este site.
+As imagens em `img/` são geradas por IA (maquete): trocar por fotos reais do restaurante.
 
 ## Railway
 New Project → Deploy from GitHub repo → depois Settings → Networking → Generate Domain.

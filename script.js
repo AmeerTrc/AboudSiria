@@ -1,10 +1,10 @@
 const PHONE = '5511958421962';
 
 const AR = {
-  navMenu:'المنيو', navBuild:'ركّب طلبك', navVisit:'العنوان',
-  h1a:'من دمشق', h1b:'إلى قلب', h1c:'ساو باولو',
+  navMenu:'المنيو', navBuild:'الطلب', navVisit:'العنوان',
+  h1:'شاورما على النار',
   lead:'شاورما سورية: دجاج أو لحم أو مشكل، تُقطّع أمامك في ساحة Paissandú.',
-  ctaOrder:'ركّب طلبك', ctaRoute:'الاتجاهات',
+  ctaOrder:'اطلب الآن',
   menuTitle:'من مطبخنا', menuSub:'للأسعار والمتوفر: اسأل عند الكاونتر.',
   chicken:'شاورما دجاج', chickenD:'دجاج متبّل على السيخ، ملفوف بالخبز العربي.',
   beef:'شاورما لحم', beefD:'شرائح لحم بأطراف محمّصة ومقرمشة.',
@@ -24,10 +24,10 @@ const AR = {
 };
 
 const EN = {
-  navMenu:'Menu', navBuild:'Build yours', navVisit:'Find us',
-  h1a:'Damascus', h1b:'in the heart', h1c:'of São Paulo',
+  navMenu:'Menu', navBuild:'Order', navVisit:'Find us',
+  h1:'Shawarma on fire',
   lead:'Syrian shawarma: chicken, beef or mixed, carved fresh at Largo do Paissandú.',
-  ctaOrder:'Build your order', ctaRoute:'Get directions',
+  ctaOrder:'Order now',
   menuTitle:'From our kitchen', menuSub:'Prices and availability: ask at the counter.',
   chicken:'Chicken shawarma', chickenD:'Spiced chicken off the spit, rolled in Arabic bread.',
   beef:'Beef shawarma', beefD:'Sliced beef with crisp, toasted edges.',
@@ -74,7 +74,6 @@ function ticket() {
   const name = d[{ chicken:'chicken', beef:'beef', mixed:'mixed', falafel:'falafel' }[p]];
   const extras = [...document.querySelectorAll('input[name=x]:checked')].map(i => d[i.value]);
   const text = `${qty} × ${name}\n${extras.length ? u.with + ': ' + extras.join(lang === 'ar' ? '، ' : ', ') : u.none}`;
-  $('#preview').src = `assets/${p}.svg`;
   $('#summary').textContent = text;
   $('#send').href = `https://wa.me/${PHONE}?text=${encodeURIComponent(u.order + ':\n' + text)}`;
   $('#q').textContent = qty;
